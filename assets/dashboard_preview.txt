@@ -1,0 +1,74 @@
+================================================================================
+🛒 FLIPKART-STYLE USER ENGAGEMENT & SALES ANALYTICS DASHBOARD PREVIEW
+================================================================================
+
+[SIDEBAR NAVIGATION & GLOBAL FILTERS]
+  * Date Range: 2026-01-01 to 2026-06-30
+  * Category: All | Mobiles | Electronics | Fashion | Grocery | Home | ...
+  * Device: All | Android | iOS | Web | Desktop
+  * City: All | Mumbai | Delhi | Bengaluru | Hyderabad | ...
+  * Membership Type: All | Free | Silver | Gold | Platinum
+
+--------------------------------------------------------------------------------
+1. EXECUTIVE OVERVIEW PAGE
+--------------------------------------------------------------------------------
+  [KPI Metrics Row]
+    - Total Users: 5,000 | Total Sessions: 24,960 | Total Orders: 12,000
+    - Total Revenue: ₹1.48Cr | Avg Order Value: ₹4,152 | Conversion: 98.4%
+  [Visuals]
+    - Chart: Net Revenue Trend (Area chart over time)
+    - Chart: Daily Order Counts (Bar chart over time)
+    - Chart: Category-wise Revenue (Pie chart: Mobiles 45%, Electronics 22%, ...)
+    - Chart: Device Sessions Split (Bar: Android 40%, iOS 30%, Web 20%, Desktop 10%)
+
+--------------------------------------------------------------------------------
+2. USER ENGAGEMENT ANALYSIS PAGE
+--------------------------------------------------------------------------------
+  [KPI Metrics Row]
+    - Avg DAU: 540 | Avg MAU: 3,250 | Session Length: 15.6m | Pages Viewed: 4.8
+  [Visuals]
+    - Chart: Daily Active Users Trend (Line chart)
+    - Chart: Average Session Duration Trend (Line chart)
+    - Chart: Traffic Source Engagement (Scatter bubble chart)
+    - Chart: City-wise User Registrations (Horizontal bar chart)
+
+--------------------------------------------------------------------------------
+3. PRODUCT ANALYTICS PAGE
+--------------------------------------------------------------------------------
+  [KPI Metrics Row]
+    - Total Products: 800 | Top Category: Mobiles | Avg Rating: 4.12 / 5
+  [Visuals]
+    - Chart: Top 10 Products by Page Views (Horizontal bar chart)
+    - Chart: Top 10 Products by Total Net Revenue (Horizontal bar chart)
+    - Chart: Average Review Rating by Brand Name (Sorted bar chart)
+
+--------------------------------------------------------------------------------
+4. FUNNEL & DROP-OFF ANALYSIS PAGE
+--------------------------------------------------------------------------------
+  [KPI Metrics Row]
+    - App Open: 100K | Search: 85K | Product View: 60K | Add to Cart: 35K | Pay Success: 12K
+  [Visuals]
+    - Chart: Purchase Conversion Funnel (Plotly Go Funnel Chart)
+    - Chart: Stage-specific User Drop-off Percentage (Red warning bar chart)
+
+--------------------------------------------------------------------------------
+5. SALES & REVENUE ANALYSIS PAGE
+--------------------------------------------------------------------------------
+  [KPI Metrics Row]
+    - Gross Revenue: ₹1.68Cr | Discounts: ₹20L | Net Revenue: ₹1.48Cr
+    - Orders: Delivered 8,420 | Cancelled 2,380 | Returned 1,200
+  [Visuals]
+    - Chart: Monthly Revenue Comparison (Green bar chart)
+    - Chart: UPI/Credit Card/COD payment share (Pie chart)
+    - Chart: Delivered vs Cancelled vs Returned (Status bar chart)
+
+--------------------------------------------------------------------------------
+6. CUSTOMER RETENTION PAGE
+--------------------------------------------------------------------------------
+  [KPI Metrics Row]
+    - New Buyers: 3,500 | Returning Buyers: 1,500 | Repeat Purchase Rate: 30.0%
+  [Visuals]
+    - Chart: New vs Returning Customers Ratio (Donut chart)
+    - Chart: Loyalty Tier Retention Rates (Platinum 85%, Gold 72%, Silver 50%)
+    - Table: Monthly Cohort Retention Grid
+================================================================================

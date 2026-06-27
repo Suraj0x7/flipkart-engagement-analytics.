@@ -1,0 +1,141 @@
+/* =========================================================
+   assets/style.css
+   Custom CSS for the Streamlit Analytics Dashboard
+   Flipkart-Style E-Commerce Demo
+   ========================================================= */
+
+/* ── Import Google Font ────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ── Global Reset & Base ───────────────────────────────── */
+* {
+    font-family: 'Inter', sans-serif !important;
+    box-sizing: border-box;
+}
+
+/* ── Main App Background ───────────────────────────────── */
+.stApp {
+    background: linear-gradient(135deg, #0d1117 0%, #161b22 50%, #0d1117 100%);
+    color: #e6edf3;
+}
+
+/* ── Sidebar ───────────────────────────────────────────── */
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #161b22 0%, #0d1117 100%);
+    border-right: 1px solid #30363d;
+}
+
+[data-testid="stSidebar"] .stMarkdown h1,
+[data-testid="stSidebar"] .stMarkdown h2,
+[data-testid="stSidebar"] .stMarkdown h3 {
+    color: #f78166;
+}
+
+/* ── KPI Metric Cards ──────────────────────────────────── */
+[data-testid="metric-container"] {
+    background: linear-gradient(135deg, #1c2128, #21262d);
+    border: 1px solid #30363d;
+    border-radius: 12px;
+    padding: 20px 24px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+[data-testid="metric-container"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 30px rgba(88, 166, 255, 0.15);
+    border-color: #58a6ff;
+}
+
+[data-testid="metric-container"] label {
+    color: #8b949e !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+
+[data-testid="metric-container"] [data-testid="stMetricValue"] {
+    color: #58a6ff !important;
+    font-size: 28px !important;
+    font-weight: 700 !important;
+}
+
+[data-testid="metric-container"] [data-testid="stMetricDelta"] {
+    font-size: 13px !important;
+}
+
+/* ── Section Headers ───────────────────────────────────── */
+h1, h2, h3 {
+    color: #e6edf3 !important;
+    font-weight: 700 !important;
+}
+
+h1 {
+    font-size: 2rem !important;
+    background: linear-gradient(90deg, #58a6ff, #f78166);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* ── Insight Boxes ─────────────────────────────────────── */
+.insight-box {
+    background: linear-gradient(135deg, #1c2128, #21262d);
+    border-left: 4px solid #58a6ff;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin: 8px 0 16px;
+    color: #8b949e;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* ── Plotly Chart Container ────────────────────────────── */
+.js-plotly-plot {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* ── Selectbox & Multiselect ───────────────────────────── */
+.stSelectbox > div > div,
+.stMultiSelect > div > div {
+    background: #21262d !important;
+    border: 1px solid #30363d !important;
+    border-radius: 8px !important;
+    color: #e6edf3 !important;
+}
+
+/* ── Date Input ────────────────────────────────────────── */
+.stDateInput > div > div {
+    background: #21262d !important;
+    border: 1px solid #30363d !important;
+    border-radius: 8px !important;
+    color: #e6edf3 !important;
+}
+
+/* ── Divider ───────────────────────────────────────────── */
+hr {
+    border-color: #30363d !important;
+    margin: 24px 0 !important;
+}
+
+/* ── Page Title Banner ─────────────────────────────────── */
+.page-banner {
+    background: linear-gradient(90deg, #1c2128, #21262d);
+    border: 1px solid #30363d;
+    border-radius: 12px;
+    padding: 20px 28px;
+    margin-bottom: 28px;
+    border-left: 5px solid #f78166;
+}
+
+/* ── Footer ────────────────────────────────────────────── */
+.footer {
+    text-align: center;
+    color: #484f58;
+    font-size: 12px;
+    margin-top: 40px;
+    padding: 16px;
+    border-top: 1px solid #21262d;
+}
